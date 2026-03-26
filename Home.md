@@ -25,7 +25,6 @@ Enhance your assistant by enabling tools, connecting external services, and addi
 
 * **[Tools Configuration](Tools)**: Enabling web search, file operations, and executing commands safely.
 * **[MCP (Model Context Protocol)](Tools#mcp-tool)**: Connecting external MCP servers to give your assistant access to external data and workflows.
-* **[Scheduled Tasks (Cron)](Cron-Tasks.md)**: Setting up recurring tasks, reminders, and scheduled executions.
 * **[Skills System](Tools#skills-tool)**: Installing modular capabilities from ClawHub.
 
 ## 📖 Reference & Troubleshooting
