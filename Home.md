@@ -14,18 +14,18 @@ If you are new to PicoClaw, start here to get your assistant running.
 
 PicoClaw requires a connection to a Large Language Model (LLM) provider and can be hooked up to various chat applications.
 
-* **[Providers and Models](../docs/providers.md)**: How to configure API keys for OpenAI, Anthropic, Gemini, local models (Ollama/vLLM), and others.
-* **[Chat Channels](../docs/chat-apps.md)**: Step-by-step guides to connect PicoClaw to Telegram, Discord, WhatsApp, WeChat, Slack, and more.
-* **[Security Configuration](../docs/security_configuration.md)**: Best practices for storing your API keys and sensitive data securely.
+* **[Providers and Models](Providers)**: How to configure API keys for OpenAI, Anthropic, Gemini, local models (Ollama/vLLM), and others.
+* **[Chat Channels](Channels)**: Step-by-step guides to connect PicoClaw to Telegram, Discord, WhatsApp, WeChat, Slack, and more.
+* **[Security Configuration](Security-configuration)**: Best practices for storing your API keys and sensitive data securely.
 
 ## 🛠️ Extending Capabilities
 
 Enhance your assistant by enabling tools, connecting external services, and adding custom scripts.
 
-* **[Tools Configuration](../docs/tools_configuration.md)**: Enabling web search, file operations, and executing commands safely.
-* **[MCP (Model Context Protocol)](../docs/tools_configuration.md#mcp-tool)**: Connecting external MCP servers to give your assistant access to external data and workflows.
+* **[Tools Configuration](Tools)**: Enabling web search, file operations, and executing commands safely.
+* **[MCP (Model Context Protocol)](Tools#mcp-tool)**: Connecting external MCP servers to give your assistant access to external data and workflows.
 * **[Scheduled Tasks (Cron)](Cron-Tasks.md)**: Setting up recurring tasks, reminders, and scheduled executions.
-* **[Skills System](../docs/tools_configuration.md#skills-tool)**: Installing modular capabilities from ClawHub.
+* **[Skills System](Tools#skills-tool)**: Installing modular capabilities from ClawHub.
 
 ## 📖 Reference & Troubleshooting
 
