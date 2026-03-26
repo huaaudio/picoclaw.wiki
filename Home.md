@@ -31,4 +31,3 @@ Enhance your assistant by enabling tools, connecting external services, and addi
 
 * **[Hardware Compatibility List](Hardware-compatibility)**: See which boards and devices have been tested.
 * **[Troubleshooting Guide](Troubleshooting)**: Solutions to common issues.
-* **[Advanced Architecture](Architecture)**: Understand Hooks, Steering, and SubTurns (for developers).
