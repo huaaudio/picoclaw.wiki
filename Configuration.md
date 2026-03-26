@@ -1,6 +1,6 @@
 # ⚙️ Configuration Guide
 
-> Back to [README](../README.md)
+> Back to [Home](Home)
 
 ## ⚙️ Configuration
 
