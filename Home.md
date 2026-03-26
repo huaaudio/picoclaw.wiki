@@ -6,10 +6,9 @@ This wiki serves as the central knowledge base for setting up, configuring, and 
 
 If you are new to PicoClaw, start here to get your assistant running.
 
-* **[Installation Guide](Installation.md)**: Learn how to download and install PicoClaw across different platforms.
-* **[WebUI Launcher Overview](WebUI-Launcher.md)**: How to use the graphical browser interface (recommended for beginners).
-* **[TUI Launcher Overview](TUI-Launcher.md)**: Managing PicoClaw via the terminal interface (for headless servers and SSH environments).
-* **[Docker Deployment](Docker-Deployment.md)**: Running PicoClaw in an isolated container.
+* **[Installation Guide](Installation)**: Learn how to download and install PicoClaw across different platforms.
+* **[WebUI Launcher Overview](WebUI-Launcher)**: How to use the graphical browser interface (recommended for beginners).
+* **[TUI Launcher Overview](TUI-Launcher)**: Managing PicoClaw via the terminal interface (for headless servers and SSH environments).
 
 ## ⚙️ Core Configuration
 
