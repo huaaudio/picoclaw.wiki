@@ -8,7 +8,6 @@ If you are new to PicoClaw, start here to get your assistant running.
 
 * **[Installation Guide](Installation)**: Learn how to download and install PicoClaw across different platforms.
 * **[WebUI Launcher Overview](WebUI-Launcher)**: How to use the graphical browser interface (recommended for beginners).
-* **[TUI Launcher Overview](TUI-Launcher)**: Managing PicoClaw via the terminal interface (for headless servers and SSH environments).
 
 ## ⚙️ Core Configuration
 
