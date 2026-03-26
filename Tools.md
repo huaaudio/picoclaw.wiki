@@ -1,5 +1,7 @@
 # Tools Configuration
 
+> Back to [Home](Home)
+
 PicoClaw's tools configuration is located in the `tools` field of `config.json`.
 
 ## Directory Structure
