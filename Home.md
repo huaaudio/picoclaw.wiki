@@ -17,6 +17,7 @@ PicoClaw requires a connection to a Large Language Model (LLM) provider and can 
 * **[Providers and Models](Providers)**: How to configure API keys for OpenAI, Anthropic, Gemini, local models (Ollama/vLLM), and others.
 * **[Chat Channels](Channels)**: Step-by-step guides to connect PicoClaw to Telegram, Discord, WhatsApp, WeChat, Slack, and more.
 * **[Security Configuration](Security-configuration)**: Best practices for storing your API keys and sensitive data securely.
+* **[Configuration File](Configuration)**: Overall configuration of PicoClaw
 
 ## 🛠️ Extending Capabilities
 
@@ -29,6 +30,6 @@ Enhance your assistant by enabling tools, connecting external services, and addi
 
 ## 📖 Reference & Troubleshooting
 
-* **[Hardware Compatibility List](../docs/hardware-compatibility.md)**: See which boards and devices have been tested.
-* **[Troubleshooting Guide](../docs/troubleshooting.md)**: Solutions to common issues.
-* **[Advanced Architecture](../docs/architecture.md)**: Understand Hooks, Steering, and SubTurns (for developers).
+* **[Hardware Compatibility List](Hardware-compatibility)**: See which boards and devices have been tested.
+* **[Troubleshooting Guide](Troubleshooting)**: Solutions to common issues.
+* **[Advanced Architecture](Architecture)**: Understand Hooks, Steering, and SubTurns (for developers).
