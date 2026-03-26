@@ -1,5 +1,7 @@
 # 🖥️ PicoClaw Hardware Compatibility List
 
+> Back to [Home](Home)
+
 PicoClaw runs on virtually any Linux device. This page tracks verified chips, products, and development boards.
 
 **Your hardware not listed?** Submit a PR to add it! Hardware vendors are welcome to contribute and co-promote.
